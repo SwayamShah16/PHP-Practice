@@ -11,7 +11,6 @@ if($_SERVER["REQUEST_METHOD"]==="POST"){
     $sql = $conn -> prepare("insert into php1(name,email,uname,pass,role) values (?,?,?,?,?)");
     $sql -> bind_param("sssss",$name,$email,$username,$password,$role);
     if($sql -> execute()){
-        $_SESSION["name"] = $name;
         header("Location:login.php");
     }
 }
