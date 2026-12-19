@@ -1,7 +1,7 @@
 <?php
 include 'db.php';
 header("Content-type:text/csv");
-header("Content-disposition:;filename=product.csv");
+header("Content-disposition:attachment;filename=product.csv");
 
 $output = fopen("php://output","w");
 fputcsv($output,array("Product Name,Price,Quantity"));
