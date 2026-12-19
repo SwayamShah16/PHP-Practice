@@ -56,7 +56,7 @@ if($_SERVER["REQUEST_METHOD"]==="POST"){
                         <input
                             type="number"
                             class="form-control"
-                            name=""
+                            name="pid"
                             id=""
                             aria-describedby="helpId"
                             placeholder=""
@@ -68,7 +68,7 @@ if($_SERVER["REQUEST_METHOD"]==="POST"){
                         <input
                             type="text"
                             class="form-control"
-                            name=""
+                            name="pname"
                             id=""
                             aria-describedby="helpId"
                             placeholder=""
@@ -80,7 +80,7 @@ if($_SERVER["REQUEST_METHOD"]==="POST"){
                         <input
                             type="number"
                             class="form-control"
-                            name=""
+                            name="price"
                             id=""
                             aria-describedby="helpId"
                             placeholder=""
@@ -92,7 +92,7 @@ if($_SERVER["REQUEST_METHOD"]==="POST"){
                         <input
                             type="number"
                             class="form-control"
-                            name=""
+                            name="quantity"
                             id=""
                             aria-describedby="helpId"
                             placeholder=""
